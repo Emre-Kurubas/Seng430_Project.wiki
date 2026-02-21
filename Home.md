@@ -1,4 +1,4 @@
-##🏥 Welcome to the SENG 430 Healthcare ML Training Tool Wiki!
+## 🏥 Welcome to the SENG 430 Healthcare ML Training Tool Wiki!
 
 Welcome to the official documentation hub for our SENG 430 final project. This wiki serves as the central repository for our team's planning, meeting notes, architecture, and feature progress.
 
