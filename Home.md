@@ -10,6 +10,8 @@ Our project aims to bridge the gap between healthcare professionals/students and
 
 - [👥 Team Members & Roles](Team)
 - [📅 Week 1 Meeting Notes](Week-1-Meeting-Notes)
+- [📅 Week 2 Meeting Notes](Week-2-Meeting-Notes)
+- [📅 Week 3 Meeting Notes](Week-3-Meeting-Notes)
 - [💻 Main Repository](https://github.com/Emre-Kurubas/Seng430_Project)
 
 ## 🛠️ Project Capabilities
