@@ -1,7 +1,7 @@
 # 📅 Week 1 Meeting Notes
 
-**Date:** [Insert Date]  
-**Time:** [Insert Time]  
+**Date:** 19-02-2026  
+**Time:** 20:30  
 **Attendees:** Cem Özal, Sertaç Ataç, Can Eltayeb, Emre Kurubaş  
 
 ---
