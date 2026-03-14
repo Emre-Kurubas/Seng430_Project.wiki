@@ -1,6 +1,6 @@
-# 📅 Week 1 Meeting Notes
+# 📅 Week 2 Meeting Notes
 
-**Date:** 19-02-2026  
+**Date:** 26-02-2026  
 **Time:** 20:30  
 **Attendees:** Cem Özal, Sertaç Ataç, Can Eltayeb, Emre Kurubaş  
 
@@ -8,32 +8,32 @@
 
 ## 📢 Agenda Items
 
-1. **Project Inception & Role Assignment**
-2. **Tech Stack Selection**
-3. **Repository Setup & Branching Strategy**
-4. **Action Items for Week 2**
+1. **Review of Week 1 Action Items**
+2. **Initial Development Progress**
+3. **Project Structure & Coding Standards**
+4. **Sprint Planning for Week 3**
 
 ## 📝 Discussion Summary
 
-- **Role Assignment:**  
-  Confirmed the roles for the semester. Emre will handle PO duties, Can will act as Scrum Master + Dev, Cem will lead development, and Sertaç will handle QA/Docs.
-  
-- **Tech Stack Confirmation:**  
-  Agreed to use **React + Vite** for a responsive frontend and **FastAPI** for a fast Python-based backend. Scikit-learn will be used for the ML pipeline.
+- **Review of Week 1 Tasks:**  
+  All action items from Week 1 were reviewed. The GitHub repository and documentation structure were successfully set up. Initial user stories were added to the backlog and the sprint board was created to track development tasks.
 
-- **Repository Rules:**  
-  Decided on a feature branch strategy (`feature/US-XXX`). `main` will be heavily protected. PRs will require at least 1 review.
+- **Project Structure Initialization:**  
+  The frontend and backend base structures were created. The frontend project was initialized using **React + Vite**, while the backend was started with **FastAPI**. Basic directory organization and dependency setup were completed.
 
-- **Project Core Features:**  
-  Reviewed the requirement to support 20 clinical domains and 6 models (KNN, SVM, Decision Tree, Random Forest, Logistic Regression, Naive Bayes).
+- **Coding Standards & Collaboration:**  
+  The team agreed on maintaining consistent coding standards and clear commit messages. Pull requests will continue to require at least one review before merging. The feature branch strategy (`feature/US-XXX`) established in Week 1 will remain in use.
+
+- **Initial Feature Planning:**  
+  Discussed the early development of the ML pipeline integration and how the frontend will communicate with the backend API. The team outlined the first components and endpoints that will be implemented during the next sprint.
 
 ## 🎯 Action Items
 
-- [ ] **Sertaç:** Finalize the GitHub repository setup (README, SETUP.md, Wiki initialization).
-- [ ] **Emre:** Draft the initial User Stories in the backlog.
-- [ ] **Can:** Setup the Sprint board and organize the next sprint planning meeting.
-- [ ] **Cem:** Initialize the foundational code structures for `frontend` and `backend` directories.
+- [ ] **Sertaç:** Expand project documentation and begin drafting API documentation.
+- [ ] **Emre:** Refine and prioritize the user stories in the backlog for the upcoming sprint.
+- [ ] **Can:** Monitor sprint progress and facilitate communication between team members.
+- [ ] **Cem:** Continue implementing the core backend endpoints and integrate the first ML model prototype.
 
 ---
 
-**Next Meeting:** [Insert Date/Time for Week 2 Meeting]
+**Next Meeting:** 05-03-2026 — 20:30
