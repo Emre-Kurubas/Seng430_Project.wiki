@@ -1,0 +1,1 @@
+[View PDF](https://github.com/Emre-Kurubas/Seng430_Project/blob/main/docs/Weekly%20report.pdf)
