@@ -9,6 +9,7 @@ Our project aims to bridge the gap between healthcare professionals/students and
 ## 📌 Quick Links
 
 - [👥 Team Members & Roles](Team)
+- [📊 Latest Test Execution](Latest-Test-Execution)
 - [📅 Week 1 Meeting Notes](Week-1-Meeting-Notes)
 - [📅 Week 2 Meeting Notes](Week-2-Meeting-Notes)
 - [📅 Week 3 Meeting Notes](Week-3-Meeting-Notes)
