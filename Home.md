@@ -11,7 +11,7 @@ Our project aims to bridge the gap between healthcare professionals/students and
 - [👥 Team Members & Roles](Team)
 - [🧪 Latest Test Execution](Latest-Test-Execution)
 - [📊 Weekly Progress Report - Sprint 1](Weekly-Progress-Report)
-- [📊 Weekly Progress Report - Sprint 3](Weekly Progress Report ‐ Sprint 3)
+- [📊 Weekly Progress Report - Sprint 3](Weekly-Progress-Report-Sprint-3)
 - [📅 Week 1 Meeting Notes](Week-1-Meeting-Notes)
 - [📅 Week 2 Meeting Notes](Week-2-Meeting-Notes)
 - [📅 Week 3 Meeting Notes](Week-3-Meeting-Notes)
