@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-section-id="1i0v8g4" data-start="130" data-end="155">♿ Accessibility Fix Log</h1>
 <h2 data-section-id="l63aon" data-start="157" data-end="171">📌 Overview</h2>
 <p data-start="172" data-end="333">This document outlines the accessibility improvements implemented in the <strong data-start="245" data-end="258">HEALTH-AI</strong> platform to enhance usability, readability, and inclusivity for all users.</p>
 <p data-start="335" data-end="472">The fixes focus on improving <strong data-start="364" data-end="382">visual clarity</strong>, <strong data-start="384" data-end="401">user guidance</strong>, and <strong data-start="407" data-end="434">overall user experience</strong>, aligned with WCAG 2.1 AA principles.</p>
